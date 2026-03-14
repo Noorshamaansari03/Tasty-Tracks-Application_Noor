@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "197579378980",
+    "project_id": "tasty-tracks-admin-panel",
+    "storage_bucket": "tasty-tracks-admin-panel.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:197579378980:android:19dd9a3d7572a4adc5a3b1",
+        "android_client_info": {
+          "package_name": "com.example.admintastytracks"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkGg_GZmiaIB8cEQLyIAme44XHAm9W06Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

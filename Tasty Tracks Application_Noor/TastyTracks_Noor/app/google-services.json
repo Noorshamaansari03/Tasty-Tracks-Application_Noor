@@ -1,0 +1,77 @@
+{
+  "project_info": {
+    "project_number": "197579378980",
+    "firebase_url": "https://tasty-tracks-admin-panel-default-rtdb.firebaseio.com",
+    "project_id": "tasty-tracks-admin-panel",
+    "storage_bucket": "tasty-tracks-admin-panel.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:197579378980:android:19dd9a3d7572a4adc5a3b1",
+        "android_client_info": {
+          "package_name": "com.example.admintastytracks"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "197579378980-41chhrecjjf0d2orutm68v7lifa1uo2c.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.admintastytracks",
+            "certificate_hash": "e15a0c30e2b7c424bce5cdad5cb89ff6c5f07c48"
+          }
+        },
+        {
+          "client_id": "197579378980-2nt8qapcke79qbhss56r5cv0hdhbu1cj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkGg_GZmiaIB8cEQLyIAme44XHAm9W06Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "197579378980-2nt8qapcke79qbhss56r5cv0hdhbu1cj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:197579378980:android:acb0ec4f916b5c58c5a3b1",
+        "android_client_info": {
+          "package_name": "com.example.tastytracks"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "197579378980-2nt8qapcke79qbhss56r5cv0hdhbu1cj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkGg_GZmiaIB8cEQLyIAme44XHAm9W06Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "197579378980-2nt8qapcke79qbhss56r5cv0hdhbu1cj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

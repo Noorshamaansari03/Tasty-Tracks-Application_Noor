@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="preloaded_fonts" translatable="false">
+        <item>@font/adamina</item>
+        <item>@font/aladin</item>
+        <item>@font/amarante</item>
+        <item>@font/artifika</item>
+        <item>@font/atma_light</item>
+        <item>@font/bilbo_swash_caps</item>
+        <item>@font/courgette</item>
+        <item>@font/lato</item>
+        <item>@font/lato_thin</item>
+    </array>
+</resources>
